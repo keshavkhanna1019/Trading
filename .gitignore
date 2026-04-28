@@ -1,0 +1,30 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.*
+
+# OS & editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs & scratch
+*.log
+output.txt
+trading.log
+
+# Large / regenerable artifacts (remove lines if you want them in git)
+*.parquet
+*.pkl
